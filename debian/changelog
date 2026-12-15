@@ -1,3 +1,9 @@
+qjackctl (1.0.4-1deepin1) unstable; urgency=medium
+
+  * Bump version to 1.0.4-1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:37:50 +0800
+
 qjackctl (1.0.4-1) unstable; urgency=medium
 
   * New upstream version 1.0.4
